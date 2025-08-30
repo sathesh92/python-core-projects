@@ -1,0 +1,59 @@
+{
+    "sathesh": {
+        "password": "sathesh123",
+        "balance": 50000.0,
+        "created_at": "2025-08-30T13:07:46.937925",
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 50000.0,
+                "date": "2025-08-30T13:08:53.725392"
+            },
+            {
+                "type": "deposit",
+                "amount": 50000.0,
+                "date": "2025-08-30T13:12:47.388037"
+            },
+            {
+                "type": "deposit",
+                "amount": 50000.0,
+                "date": "2025-08-30T13:16:31.860598"
+            },
+            {
+                "type": "withdraw",
+                "amount": 50000.0,
+                "date": "2025-08-30T13:16:57.246518"
+            },
+            {
+                "type": "transfer",
+                "amount": 50000.0,
+                "to": "sangeetha",
+                "date": "2025-08-30T13:19:56.456211"
+            }
+        ]
+    },
+    "sangeetha ": {
+        "password": "sangeetha123",
+        "balance": 0.0,
+        "created_at": "2025-08-30T13:17:57.194150",
+        "transactions": []
+    },
+    "sangeetha": {
+        "password": "sangeetha123",
+        "balance": 55000.0,
+        "created_at": "2025-08-30T13:18:50.175702",
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 5000.0,
+                "date": "2025-08-30T13:19:13.716849"
+            },
+            {
+                "type": "transfer",
+                "amount": 50000.0,
+                "from": "sathesh",
+                "date": "2025-08-30T13:19:56.456234"
+            }
+        ]
+    }
+}
